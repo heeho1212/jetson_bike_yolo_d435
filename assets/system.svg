@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" role="img">
+<title>Steering assistance — COMPUTER VISION   /   2024–25</title>
+<defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M0 25V0H25" fill="none" stroke="#22354a"/></pattern></defs>
+<rect width="1120" height="300" fill="#101d30"/><rect width="1120" height="300" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif"><text x="51" y="64" fill="#8abaff" font-size="18" letter-spacing="3">COMPUTER VISION   /   2024–25</text>
+<text x="48" y="136" font-size="46" font-weight="bold" fill="#f3f8ff">Steering assistance</text>
+<path d="M58 198H594" stroke="#8abaff" stroke-width="2"/>
+<circle cx="58" cy="198" r="6" fill="#8abaff"/><text x="50" y="240" font-size="20" fill="#dbe7f6">RealSense</text><circle cx="263" cy="198" r="6" fill="#8abaff"/><text x="255" y="240" font-size="20" fill="#dbe7f6">Jetson Nano</text><circle cx="468" cy="198" r="6" fill="#8abaff"/><text x="460" y="240" font-size="20" fill="#dbe7f6">Arduino Uno</text>
+</g><g transform="translate(691 22)" fill="none" stroke="#8abaff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g stroke="#dbe7f6"><circle cx="82" cy="171" r="62"/><circle cx="301" cy="171" r="62"/><path d="M82 171L144 74L181 171H82M181 171L268 74H144L133 48H105M301 171L259 44H302"/></g>
+<rect x="279" y="65" width="40" height="18" rx="4"/><path d="M330 73l65-34m-65 34l65 28m-65-28h65" stroke-dasharray="5 8"/><circle cx="181" cy="171" r="12" fill="#101d30"/></g></svg>
