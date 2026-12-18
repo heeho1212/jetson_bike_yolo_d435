@@ -3,7 +3,9 @@
 **2024.03–2025.03 청소년 노벨캠프 연구 · 2025년 봄 후속 학회 발표**  
 경고를 받은 운전자가 바로 반응하기 어려운 상황에서, 전방의 사람을 감지한 뒤 실제 핸들에 힘을 전달하는 과정을 시제품으로 검증했다.
 
-![깊이 카메라와 마이크로컨트롤러를 이용한 조향 구조](assets/system.svg)
+**[청소년 노벨캠프 연구활동 보고서 읽기](docs/report.pdf)** · 공개용 PDF 6쪽 · [시스템 개요](assets/system.svg)
+
+<p align="center"><img src="assets/prototype.png" width="680" alt="조향부와 후방 제어 장치를 장착한 시험 자전거"><br><em>조향부와 후방 제어 장치를 장착한 시험 자전거</em></p>
 
 ## 인식에서 조향까지
 
@@ -20,6 +22,10 @@ flowchart LR
 ```
 
 ## 설계를 바꾼 이유
+
+| 핸들에 장착한 서보 구동부 | 후방에 배치한 Jetson 제어부 |
+|:---:|:---:|
+| <img src="assets/steering.png" width="310" alt="핸들에 장착한 서보 구동부"> | <img src="assets/controller.png" width="310" alt="후방에 배치한 Jetson 제어부"> |
 
 전기자전거 배터리의 출력 전압을 Jetson Nano에 맞추기 위해 절연형 DC-DC 컨버터(RSD-30L-5)로 5 V를 공급했다. 서보 고정용 3D 프린팅 부품은 출력 치수가 작아 장착부를 재가공했다.
 
